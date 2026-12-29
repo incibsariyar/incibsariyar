@@ -1,12 +1,12 @@
-# Hi, I'm incibsariyar 👋
+# Hi, I'm incibsariyar
 
-I work on robotics software, mainly embedded C and ROS 2. I'm a member of the [IZTECH Robotic Systems](https://github.com/Iztech-Robotic-Systems) team, where I work on our turret prototype.
+I work on robotics software, mainly embedded C and ROS 2. I am interested in computer architecture.
 
 ## What I'm working on
 
-- 🎯 **Turret prototype** (IZTECH Robotic Systems): embedded C on the control board
-- 🤖 **ROS 2 Jazzy**: communication nodes between ROS 2 and embedded boards
-- 🛰️ **[turret-sim](https://github.com/incibsariyar/turret-sim)**: pan-tilt turret simulation in Gazebo
+- **Turret prototype**: embedded C on the control board
+- **ROS 2 Jazzy**: communication nodes between ROS 2 and embedded boards
+- **[turret-sim](https://github.com/incibsariyar/turret-sim)**: pan-tilt turret simulation in Gazebo
 
 ## Tools
 
